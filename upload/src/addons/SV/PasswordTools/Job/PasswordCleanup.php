@@ -37,9 +37,9 @@ class PasswordCleanup extends AbstractJob
      */
     public function run($maxRunTime): JobResult
     {
-        $cutoff = $this->data['cutOff'] ?? 0;
+        $cutOff = $this->data['cutOff'] ?? 0;
         $batchSize = $this->data['batch'] ?? 0;
-        if ($cutoff <= 0 || $batchSize <= 0)
+        if ($cutOff <= 0 || $batchSize <= 0)
         {
             return $this->complete();
         }
@@ -53,7 +53,7 @@ class PasswordCleanup extends AbstractJob
             DELETE
             FROM xf_sv_pwned_hash_cache
             WHERE last_update < ?
-        ', $batchSize), $cutoff);
+        ', $batchSize), $cutOff);
 
         if ($statement->rowsAffected() < $batchSize)
         {
