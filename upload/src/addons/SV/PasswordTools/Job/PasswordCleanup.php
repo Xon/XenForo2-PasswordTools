@@ -37,7 +37,7 @@ class PasswordCleanup extends AbstractJob
      */
     public function run($maxRunTime): JobResult
     {
-        $cutoff = $this->data['cutoff'] ?? 0;
+        $cutoff = $this->data['cutOff'] ?? 0;
         $batchSize = $this->data['batch'] ?? 0;
         if ($cutoff <= 0 || $batchSize <= 0)
         {
