@@ -1,0 +1,5 @@
+{"_file":"admin/option_template_passwordtools_check_types.html","hash":"095fc9f656f87fb8e93b29ea4aa4b840","version_id":1721072524,"version_string":"3.10.2"}
+{"_file":"admin/option_template_svPasswordStrengthMeter_blacklist.html","hash":"148124757691f069e1a6199befa2cd87","version_id":2000000,"version_string":"2.0.0"}
+{"_file":"admin/svPasswordTools_tools_test_password.html","hash":"cfff5c524e8faf1a055b4b8e66f625d8","version_id":1740326116,"version_string":"3.12.2"}
+{"_file":"public/alert_user_pwned_password.html","hash":"43efafae4d2866a0263867efc78769fe","version_id":3040000,"version_string":"3.4.0"}
+{"_file":"public/push_user_pwned_password.html","hash":"249e0a3ba52114307a841f42d2285f29","version_id":3040000,"version_string":"3.4.0"}

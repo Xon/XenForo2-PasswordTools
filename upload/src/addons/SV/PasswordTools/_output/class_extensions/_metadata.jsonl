@@ -1,0 +1,10 @@
+{"_file":"XF-Admin-Controller-Tools_SV-PasswordTools-XF-Admin-Controller-Tools.json","hash":"460c32e4fa83b22e253bad7b338f4e5c"}
+{"_file":"XF-ControllerPlugin-Login_SV-PasswordTools-XF-ControllerPlugin-Login.json","hash":"df338aa4e9b10b07e7abbda25933d8b4"}
+{"_file":"XF-Entity-TfaProvider_SV-PasswordTools-XF-Entity-TfaProvider.json","hash":"e50e2e6fafc81215dc244ee6ddea816b"}
+{"_file":"XF-Entity-UserAuth_SV-PasswordTools-XF-Entity-UserAuth.json","hash":"a1e5a9d58ed2608c3dac988d584fdce2"}
+{"_file":"XF-Entity-UserAuth_SV-PasswordTools-XF-Entity-UserAuthCompatPatch.json","hash":"3e9d33ff74e16d5109ca916b76b9e051"}
+{"_file":"XF-Entity-UserAuth_SV-PasswordTools-XF-Entity-UserAuthPatch.json","hash":"20a7380fb3fe5c2d1f2adef3ea8ff7f3"}
+{"_file":"XF-Entity-User_SV-PasswordTools-XF-Entity-User.json","hash":"07e5f74696ae1689161ab660b7f2f65f"}
+{"_file":"XF-Repository-Tfa_SV-PasswordTools-XF-Repository-Tfa.json","hash":"3a61f15971b029f4a4ffda140612009e"}
+{"_file":"XF-Repository-User_SV-PasswordTools-XF-Repository-User.json","hash":"c9159cf6798f0ecc1d6a1fa9d9d19930"}
+{"_file":"XF-Service-User-Login_SV-PasswordTools-XF-Service-User-Login.json","hash":"a31886115d026531fd73b82449bd49b6"}
