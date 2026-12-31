@@ -17,7 +17,7 @@
             "type":"package",
             "package": {
                 "name": "bjeavons/zxcvbn-php",
-                "version":"1.4.2",
+                "version":"1.4.5",
                 "source": {
                     "url": "https://github.com/Xon/zxcvbn-php.git",
                     "type": "git",
